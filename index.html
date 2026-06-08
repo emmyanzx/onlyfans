@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Go and Read your Bible, Precious!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Particle canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Confetti canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Main page -->
+    <main class="page">
+
+      <!-- Top greeting -->
+      <p class="greeting" id="greeting">Good morning, Precious!</p>
+
+      <!-- Cross icon -->
+      <div class="cross-wrap" id="cross-wrap" title="Click me!">
+        <div class="cross">
+          <div class="cross__v"></div>
+          <div class="cross__h"></div>
+        </div>
+        <div class="cross-glow"></div>
+      </div>
+
+      <!-- Main message (typewriter) -->
+      <div class="message-wrap">
+        <h1 class="message" id="message"></h1>
+        <span class="cursor" id="cursor">|</span>
+      </div>
+
+      <!-- Subtitle -->
+      <p class="subtitle" id="subtitle"></p>
+
+      <!-- Verse card -->
+      <div class="verse-card" id="verse-card">
+        <p class="verse-text" id="verse-text"></p>
+        <p class="verse-ref"  id="verse-ref"></p>
+        <div class="verse-progress">
+          <div class="verse-progress__fill" id="verse-progress"></div>
+        </div>
+      </div>
+
+      <!-- Action button -->
+      <button class="btn-blessing" id="btn-blessing">
+        <span class="btn-blessing__icon">✦</span>
+        Receive a Blessing
+        <span class="btn-blessing__icon">✦</span>
+      </button>
+
+      <!-- Blessing toast -->
+      <div class="blessing-toast hidden" id="blessing-toast">
+        <span id="blessing-text"></span>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>Click the cross for a surprise · Press the button for a blessing</p>
+      </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
